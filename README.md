@@ -2,15 +2,15 @@
 
 Rechner und Nachschlagewerke für Elektrotechnik-Studierende: 61 Werkzeuge in einer App, komplett offline, ohne Tracking.
 
-**➜ [Neueste Version herunterladen](../../releases/latest)**
+**➜ [Im Browser öffnen](https://malwin1234.github.io/ET-Toolbox-Download/)** · **[Downloads (APK, HTML)](../../releases/latest)**
 
 ## Installation
 
-| Gerät | Datei | So geht's |
-|---|---|---|
-| **Android** | `ET-Toolbox-x.y.z.apk` | Herunterladen und öffnen. Beim ersten Mal „Installation aus unbekannten Quellen“ erlauben. |
-| **Mac, Windows, Linux** | `ET-Toolbox-x.y.z.html` | Herunterladen und doppelklicken. Die App öffnet sich im Browser und braucht kein Internet. |
-| **iPhone, iPad** | `ET-Toolbox-x.y.z.html` | In der App **Dateien** sichern. Dann die kostenlose App **Microsoft Edge** installieren, die Datei lange antippen und über **Teilen → Edge** öffnen. Einfaches Antippen zeigt nur eine Vorschau, in der die Rechner nicht reagieren. |
+| Gerät | So geht's |
+|---|---|
+| **iPhone, iPad** | In **Safari** [malwin1234.github.io/ET-Toolbox-Download](https://malwin1234.github.io/ET-Toolbox-Download/) öffnen und auf **Teilen** tippen (das Quadrat mit Pfeil). Dann **Zum Home-Bildschirm** und **Hinzufügen** wählen. Die App startet danach wie eine normale App vom Home-Bildschirm und funktioniert auch ohne Internet. |
+| **Android** | `ET-Toolbox-x.y.z.apk` aus den [Downloads](../../releases/latest) laden und öffnen. Beim ersten Mal „Installation aus unbekannten Quellen“ erlauben. |
+| **Mac, Windows, Linux** | Den Link oben im Browser öffnen. Alternativ `ET-Toolbox-x.y.z.html` aus den [Downloads](../../releases/latest) laden und doppelklicken. |
 
 Eingaben, Favoriten und das Design (hell/dunkel) bleiben gespeichert.
 
