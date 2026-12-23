@@ -32,3 +32,6 @@ Eingaben, Favoriten und das Design (hell/dunkel) bleiben gespeichert.
 Die Werte sind gegen Normen und Datenblätter geprüft, die Quelle steht jeweils beim Werkzeug. Schnittdaten und Anziehdrehmomente sind Richtwerte. Pinbelegungen vor dem Einbau mit dem Datenblatt des Herstellers abgleichen.
 
 Fehler gefunden? Gerne als [Issue](../../issues) melden.
+
+---
+Alle Rechte vorbehalten, siehe [LICENSE](LICENSE). Weitergabe der Dateien nur mit Erlaubnis.
